@@ -1,9 +1,16 @@
 # Rust-Daily
 
-A small Rust snippet committed automatically every day, alongside my Rust learning projects.
+Small Rust snippets committed automatically a few times a day, alongside my Rust learning projects.
 
-## Snippets
+**Snippets so far:** 8
 
-- [2026-12-14.rs](daily/2026-12-14.rs)
-- [2026-12-15.rs](daily/2026-12-15.rs)
-- [2026-12-16.rs](daily/2026-12-16.rs)
+## Files
+
+- 2026-12-14.rs
+- 2026-12-15.rs
+- 2026-12-16-1013.rs
+- 2026-12-16-1312.rs
+- 2026-12-16-1516.rs
+- 2026-12-16-1611.rs
+- 2026-12-16-1922.rs
+- 2026-12-16.rs
