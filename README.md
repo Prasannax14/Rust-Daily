@@ -2,7 +2,7 @@
 
 Small Rust snippets committed automatically a few times a day, alongside my Rust learning projects.
 
-**Snippets so far:** 59
+**Snippets so far:** 63
 
 ## Files
 
@@ -65,3 +65,7 @@ Small Rust snippets committed automatically a few times a day, alongside my Rust
 - 2026-12-30-1302.rs
 - 2026-12-30-1602.rs
 - 2026-12-30-1929.rs
+- 2026-12-31-1011.rs
+- 2026-12-31-1346.rs
+- 2026-12-31-1643.rs
+- 2026-12-31-1943.rs
